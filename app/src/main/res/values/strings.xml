@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">GitPulse</string>
+
+    <!-- Auth -->
+    <string name="auth_title">GitPulse</string>
+    <string name="auth_subtitle">Коммитьте, пушьте и просматривайте историю GitHub в современном ритме</string>
+    <string name="auth_token_label">Персональный токен GitHub (PAT)</string>
+    <string name="auth_token_placeholder">ghp_… или github_pat_…</string>
+    <string name="auth_token_helper">Создайте токен с правами repo в настройках GitHub Developer settings. Токен шифруется через Android Keystore.</string>
+    <string name="auth_sign_in">Войти через GitHub</string>
+    <string name="auth_create_token">Создать токен на GitHub</string>
+    <string name="auth_security_badge">Шифрование Android Keystore • Без сторонних серверов</string>
+    <string name="auth_error_empty_token">Введите персональный токен GitHub</string>
+    <string name="auth_error_invalid_token">Недействительный токен или недостаточно прав</string>
+    <string name="auth_error_network">Не удалось подключиться к GitHub. Проверьте интернет</string>
+    <string name="auth_validating">Проверка токена…</string>
+    <string name="auth_show_token">Показать токен</string>
+    <string name="auth_hide_token">Скрыть токен</string>
+    <string name="auth_quick_guide_title">Какие права нужны токену?</string>
+    <string name="auth_quick_guide_body">Classic token: отметьте галочку «repo». Fine-grained token: разрешите Contents (Read and write) и Metadata (Read-only).</string>
+
+    <!-- Navigation -->
+    <string name="nav_repos">Репозитории</string>
+    <string name="nav_history">История</string>
+    <string name="nav_commit">Коммит</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Repositories -->
+    <string name="repos_title">Репозитории</string>
+    <string name="repos_search_placeholder">Поиск репозиториев…</string>
+    <string name="repos_empty_title">Репозитории не найдены</string>
+    <string name="repos_empty_subtitle">Создайте новый репозиторий на GitHub или измените поисковый запрос</string>
+    <string name="repos_filter_all">Все</string>
+    <string name="repos_filter_private">Приватные</string>
+    <string name="repos_filter_public">Публичные</string>
+    <string name="repos_private_badge">Приватный</string>
+    <string name="repos_public_badge">Публичный</string>
+    <string name="repos_active_badge">Активен</string>
+    <string name="repos_select_hint">Выберите репозиторий для коммитов и истории</string>
+    <string name="repos_refresh">Обновить</string>
+
+    <!-- Branches -->
+    <string name="branch_label">Ветка</string>
+    <string name="branch_selector_title">Выбор ветки</string>
+    <string name="branch_create_title">Новая ветка</string>
+    <string name="branch_create_placeholder">feature/my-change</string>
+    <string name="branch_create_button">Создать</string>
+    <string name="branch_create_from">От текущей ветки: %1$s</string>
+    <string name="branch_default_tag">по умолчанию</string>
+    <string name="branch_created_success">Ветка «%1$s» создана</string>
+
+    <!-- Commit History -->
+    <string name="history_title">История</string>
+    <string name="history_empty_title">Коммитов пока нет</string>
+    <string name="history_empty_subtitle">В выбранной ветке ещё нет сохранённых изменений</string>
+    <string name="history_no_repo_title">Выберите репозиторий</string>
+    <string name="history_no_repo_subtitle">Перейдите на вкладку «Репозитории», чтобы загрузить историю коммитов</string>
+    <string name="history_go_to_repos">Выбрать репозиторий</string>
+    <string name="history_copy_sha">Скопировать SHA</string>
+    <string name="history_sha_copied">SHA скопирован</string>
+    <string name="history_filter_hint">Фильтр по сообщению…</string>
+    <string name="history_open_on_github">Открыть на GitHub</string>
+    <string name="history_stats_additions">+%1$d</string>
+    <string name="history_stats_deletions">-%1$d</string>
+    <string name="history_files_changed">Изменённые файлы (%1$d)</string>
+    <string name="history_no_patch">Бинарный файл или патч слишком большой для предпросмотра</string>
+    <string name="history_load_error">Не удалось загрузить историю</string>
+    <string name="history_retry">Повторить</string>
+    <string name="history_commit_details">Детали коммита</string>
+    <string name="history_back">Назад</string>
+
+    <!-- Commit & Push -->
+    <string name="commit_title">Коммит и пуш</string>
+    <string name="commit_stage_header">Подготовленные изменения</string>
+    <string name="commit_add_file">Добавить файл</string>
+    <string name="commit_pick_repo_file">Из репозитория</string>
+    <string name="commit_new_file">Новый файл</string>
+    <string name="commit_empty_changes_title">Нет подготовленных файлов</string>
+    <string name="commit_empty_changes_subtitle">Отредактируйте файл из репозитория или создайте новый, чтобы выполнить коммит и пуш</string>
+    <string name="commit_message_label">Сообщение коммита</string>
+    <string name="commit_message_placeholder">feat: обновил логику экрана…</string>
+    <string name="commit_description_label">Расширенное описание (необязательно)</string>
+    <string name="commit_push_button">Закоммитить и запушить</string>
+    <string name="commit_pushing">Выполняется коммит и push…</string>
+    <string name="commit_success">Успешно отправлено в %1$s (%2$s)</string>
+    <string name="commit_error_no_files">Добавьте хотя бы один файл для коммита</string>
+    <string name="commit_error_no_message">Введите сообщение коммита</string>
+    <string name="commit_remove_staged">Убрать из коммита</string>
+    <string name="commit_edit_staged">Редактировать файл</string>
+    <string name="commit_status_added">Новый</string>
+    <string name="commit_status_modified">Изменён</string>
+    <string name="commit_status_deleted">Удалён</string>
+    <string name="commit_quick_prefix_feat">feat:</string>
+    <string name="commit_quick_prefix_fix">fix:</string>
+    <string name="commit_quick_prefix_docs">docs:</string>
+    <string name="commit_quick_prefix_refactor">refactor:</string>
+    <string name="commit_browser_title">Файлы репозитория</string>
+    <string name="commit_browser_empty">Папка пуста</string>
+    <string name="commit_editor_title">Редактор файла</string>
+    <string name="commit_editor_path_label">Путь к файлу</string>
+    <string name="commit_editor_path_placeholder">src/README.md</string>
+    <string name="commit_editor_content_label">Содержимое</string>
+    <string name="commit_editor_save">Добавить в коммит</string>
+    <string name="commit_editor_delete_toggle">Удалить этот файл в коммите</string>
+    <string name="commit_editor_cancel">Отмена</string>
+    <string name="commit_diff_preview">Предпросмотр diff</string>
+    <string name="commit_show_editor">Редактор</string>
+    <string name="commit_branch_target">Целевая ветка: %1$s</string>
+    <string name="commit_drafts_saved">Черновик сохранён локально</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_account_section">Аккаунт GitHub</string>
+    <string name="settings_appearance_section">Оформление</string>
+    <string name="settings_theme_label">Тема приложения</string>
+    <string name="settings_theme_system">Системная</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+    <string name="settings_dynamic_color">Динамические цвета Material You</string>
+    <string name="settings_dynamic_color_subtitle">Адаптировать палитру под обои устройства (Android 12+)</string>
+    <string name="settings_sign_out">Выйти из аккаунта</string>
+    <string name="settings_sign_out_confirm_title">Выйти из GitHub?</string>
+    <string name="settings_sign_out_confirm_body">Зашифрованный токен будет удалён с этого устройства. Локальные черновики останутся до повторного входа.</string>
+    <string name="settings_cancel">Отмена</string>
+    <string name="settings_about_section">О приложении</string>
+    <string name="settings_about_version">GitPulse 0.1.0 • Material 3 Expressive</string>
+    <string name="settings_repos_count">%1$d реп.</string>
+    <string name="settings_followers_count">%1$d подп.</string>
+    <string name="settings_following_count">%1$d подписок</string>
+</resources>
